@@ -36,7 +36,7 @@
       "matchFileNames": [
         "src/logicApp/Functions/TrackAvailabilityInAppInsights.LogicApp.Functions.csproj"
       ],
-      "allowedVersions": "10.*",
+      "allowedVersions": "<11",
       "description": "Pin Microsoft.Extensions.Logging packages to use version 10.* to match .NET target framework of the Logic App custom code project."
     },
     {
@@ -48,6 +48,19 @@
       ],
       "allowedVersions": "<3",
       "description": "Microsoft.ApplicationInsights 3.0.0 depends on Microsoft.Extensions.Logging(.Abstractions) version 8.0.0, which is not supported in a Logic App custom code project."
+    },
+    {
+      "matchPackageNames": [
+        "dotnet-sdk"
+      ],
+      "matchFileNames": [
+        "src/logicApp/global.json"
+      ],
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "enabled": false,
+      "description": "Prevent .NET major SDK upgrades in global.json of Logic App projects. It should stay on current major version."
     }
   ]
 }

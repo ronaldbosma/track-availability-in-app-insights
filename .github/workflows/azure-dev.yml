@@ -55,25 +55,23 @@ jobs:
       - name: Setup azd
         uses: Azure/setup-azd@v2
 
+      - name: Setup Azure Logic Apps Standard azd extension
+        run: |
+          azd ext install azure.logicappsstandard
+
       - name: Setup .NET 11
         uses: actions/setup-dotnet@v6
         with:
           dotnet-version: "11.0.x"
-
-      # This template uses a workaround to deploy the Logic App workflow, which requires the npm CLI.
-      - name: Setup Node.js
-        uses: actions/setup-node@v7
-        with:
-          node-version: "latest"
 
       - name: Print Tool Versions
         run: |
           az version
           az bicep version
           azd version
+          Write-Host "azd extensions:"
+          azd ext list
           Write-Host ".NET SDK Version: $(dotnet --version)"
-          Write-Host "Node.js Version: $(node --version)"
-          Write-Host "npm Version: $(npm --version)"
 
       # Use Azure CLI authentication with azd commands so credentials are shared between azd commands and az (Azure CLI) commands used in hooks.
       - name: Configure azd to use Azure CLI Authentication
@@ -105,17 +103,20 @@ jobs:
 
       - name: Run Unit Tests for Function App
         run: |
-          dotnet run --report-gh
+          dotnet restore --locked-mode
+          dotnet run --no-restore --report-gh
         working-directory: ./src/functionApp/TrackAvailabilityInAppInsights.FunctionApp.Tests
 
       - name: Run Unit Tests for Logic App Functions
         run: |
-          dotnet run --report-gh
+          dotnet restore --locked-mode
+          dotnet run --no-restore --report-gh
         working-directory: ./src/logicApp/Functions.Tests
 
       - name: Run Unit Tests for Logic App Workflows
         run: |
-          dotnet run --report-gh
+          dotnet restore --locked-mode
+          dotnet run --no-restore --report-gh
         working-directory: ./src/logicApp/Workflows.Tests
 
       - name: Create artifacts folder
@@ -124,10 +125,12 @@ jobs:
 
       - name: Package Function App
         run: |
+          dotnet restore ./src/functionApp/TrackAvailabilityInAppInsights.FunctionApp/TrackAvailabilityInAppInsights.FunctionApp.csproj --locked-mode
           azd package functionApp --output-path ./artifacts/functionapp-package.zip --no-prompt
 
       - name: Package Logic App
         run: |
+          dotnet restore ./src/logicApp/Functions/TrackAvailabilityInAppInsights.LogicApp.Functions.csproj --locked-mode
           azd package logicApp --output-path ./artifacts/logicapp-package.zip --no-prompt
 
       - name: Upload Function App Package
@@ -168,6 +171,10 @@ jobs:
 
       - name: Setup azd
         uses: Azure/setup-azd@v2
+
+      - name: Setup Azure Logic Apps Standard azd extension
+        run: |
+          azd ext install azure.logicappsstandard
 
       # Use Azure CLI authentication with azd commands so credentials are shared between azd commands and az (Azure CLI) commands used in hooks.
       - name: Configure azd to use Azure CLI Authentication
@@ -270,6 +277,10 @@ jobs:
 
       - name: Setup azd
         uses: Azure/setup-azd@v2
+
+      - name: Setup Azure Logic Apps Standard azd extension
+        run: |
+          azd ext install azure.logicappsstandard
 
       # Use Azure CLI authentication with azd commands so credentials are shared between azd commands and az (Azure CLI) commands used in hooks.
       - name: Configure azd to use Azure CLI Authentication
