@@ -4,11 +4,11 @@
     "net8.0": {
       "Microsoft.Azure.Workflows.WebJobs.Tests.Extension": {
         "type": "Direct",
-        "requested": "[1.0.1, )",
-        "resolved": "1.0.1",
-        "contentHash": "+bk7mnFtmx3ROWpJE7u18UPg+hvFMexMxr61DKGgviv5jZ7TJgaLe38HOWISwID3ocD+dnm3OPU7HMLfdy2bXg==",
+        "requested": "[1.0.3, )",
+        "resolved": "1.0.3",
+        "contentHash": "fb0kZvdXq9I5Skjm/OG1OT5YfO1KHklkhKWFWUT6oScpuLlKhuw16qwWmQ0Rkmv8TiFZhY4tAtfBfurV/WOpeg==",
         "dependencies": {
-          "Microsoft.Azure.Workflows.WebJobs.Extension": "[1.149.59, 2.0.0)"
+          "Microsoft.Azure.Workflows.WebJobs.Extension": "[1.165.50, 2.0.0)"
         }
       },
       "Microsoft.Testing.Extensions.CodeCoverage": {
@@ -95,12 +95,11 @@
       },
       "Azure.AI.Agents.Persistent": {
         "type": "Transitive",
-        "resolved": "1.0.0",
-        "contentHash": "UvZDiILHniNDcdvNYo7RfRasQs6SdzQJGv+Cg1yIDJxz6WwkQXF04ezzy89egEBmtgnxo87hql32FfpU3LYIxw==",
+        "resolved": "1.2.0-beta.5",
+        "contentHash": "NoJap4gi26UVK5EXwYfVum7Pi91NvPXtdUB9X+NZZ3ooI4Q4tHsK9ZEhjNfJ7n/jX2l8zPetcRJ2YZqTbDAlhQ==",
         "dependencies": {
-          "Azure.Core": "1.46.1",
-          "Azure.Identity": "1.13.1",
-          "System.ClientModel": "1.4.1"
+          "Azure.Core": "1.47.3",
+          "Microsoft.Extensions.AI.Abstractions": "9.8.0"
         }
       },
       "Azure.AI.DocumentIntelligence": {
@@ -112,22 +111,31 @@
           "System.ClientModel": "1.2.1"
         }
       },
+      "Azure.AI.Inference": {
+        "type": "Transitive",
+        "resolved": "1.0.0-beta.4",
+        "contentHash": "HNiPXhBoCDLTq1IX9wrqXKYwy8ON+U0nSHkba7qxFRXjMKCqA9WiQIHbnoO5i6Oet2/qbDkRDWjjnmQQJKdqsw==",
+        "dependencies": {
+          "Azure.Core": "1.44.1",
+          "System.ClientModel": "1.4.0-beta.1"
+        }
+      },
       "Azure.AI.OpenAI": {
         "type": "Transitive",
-        "resolved": "2.2.0-beta.5",
-        "contentHash": "TqSsWtlrUwPsBTWSVSFIKN8H7ZM3sdGr0mUqvsQdvy6oQ1SGdRNghHP72pdlKlyqHYzjK6QQDd7lBHFnX1V0HQ==",
+        "resolved": "2.3.0-beta.2",
+        "contentHash": "0E4l6JY/yrEGcWoTkp531aEp0gLQ7QGSgrZLMt83xcPhK1BOEfN3hK+puewAqQ++gTKH/iKKEEnmPSt2mXaZwA==",
         "dependencies": {
-          "Azure.Core": "1.47.0",
-          "OpenAI": "2.2.0"
+          "Azure.Core": "1.47.3",
+          "OpenAI": "2.3.0"
         }
       },
       "Azure.Core": {
         "type": "Transitive",
-        "resolved": "1.47.1",
-        "contentHash": "oPcncSsDHuxB8SC522z47xbp2+ttkcKv2YZ90KXhRKN0YQd2+7l1UURT9EBzUNEXtkLZUOAB5xbByMTrYRh3yA==",
+        "resolved": "1.47.3",
+        "contentHash": "u/uCNtUWT+Q/Is7/PAMy3KP9kq5vY5klRnyAvRxO/kEa5OnV3/X5lHlCajNANC7vmej6jAqceqLBJNO/VyCKzg==",
         "dependencies": {
           "Microsoft.Bcl.AsyncInterfaces": "8.0.0",
-          "System.ClientModel": "1.5.1",
+          "System.ClientModel": "1.6.1",
           "System.Memory.Data": "8.0.1"
         }
       },
@@ -1047,18 +1055,17 @@
       },
       "Microsoft.Azure.Cosmos": {
         "type": "Transitive",
-        "resolved": "3.39.2",
-        "contentHash": "JUgToJydUSWXq92dganHOgN7la0oG0tQcM9U60DjBjv6+2sZdB/A+BbQ3Jc4sy589jeIfXuKx36/Vg+weA6ZHA==",
+        "resolved": "3.55.0",
+        "contentHash": "s4VxMrLM/6GnbuYWK8iXez4yYSpq5XLxtx2RcqH5o92T7bQBiSleEENpen37niuH6wys4u5o1XlY1PdjBk3u2A==",
         "dependencies": {
-          "Azure.Core": "1.19.0",
-          "Microsoft.Bcl.AsyncInterfaces": "1.0.0",
+          "Azure.Core": "1.44.1",
+          "Microsoft.Bcl.AsyncInterfaces": "6.0.0",
           "Microsoft.Bcl.HashCode": "1.1.0",
-          "Newtonsoft.Json": "10.0.2",
           "System.Buffers": "4.5.1",
           "System.Collections.Immutable": "1.7.0",
           "System.Configuration.ConfigurationManager": "6.0.0",
-          "System.Diagnostics.DiagnosticSource": "6.0.1",
-          "System.Memory": "4.5.4",
+          "System.Diagnostics.DiagnosticSource": "8.0.1",
+          "System.Memory": "4.5.5",
           "System.Numerics.Vectors": "4.5.0",
           "System.Runtime.CompilerServices.Unsafe": "6.0.0",
           "System.Threading.Tasks.Extensions": "4.5.4",
@@ -1067,11 +1074,11 @@
       },
       "Microsoft.Azure.Cosmos.Direct": {
         "type": "Transitive",
-        "resolved": "3.20.0",
-        "contentHash": "wQt9Y3R3TyeUzWQPNP3XWDwu25tP9q0JiJmJAmBhAYZkO7CXk1vp5icCzstA4zFDMk3QeV+Dqor9Mmo2rnYxvg==",
+        "resolved": "3.41.3",
+        "contentHash": "T9ogbWo9ogGVWokPRtmL8/14SToVSvf7eKe+cn5O2b9r7J0TctVSWeFXbB+/KIfNpBR3Eao3PDbIk/xd1vDfKQ==",
         "dependencies": {
           "Newtonsoft.Json": "10.0.2",
-          "System.Configuration.ConfigurationManager": "4.5.0"
+          "System.Configuration.ConfigurationManager": "6.0.0"
         }
       },
       "Microsoft.Azure.Kusto.Cloud.Platform": {
@@ -1324,14 +1331,14 @@
       },
       "Microsoft.Azure.Workflows.WebJobs.Extension": {
         "type": "Transitive",
-        "resolved": "1.149.59",
-        "contentHash": "Hw0K6jPgjde7mi/QZdo/e6ySacSev3pOlE/WJsVJxIPbrjJPNET0j3/aQh1RoB5NPO5ndYQtkViO2OYsthu6IQ==",
+        "resolved": "1.165.50",
+        "contentHash": "xVSrrMgACXk9gfdkmV3Qgv+t1YcCu47YolnJamG4uNCT5nP7t3eGCO9LkOG3jEQdFAnElhHNTrJ/+g+oEfp7JA==",
         "dependencies": {
           "Antlr4.Runtime.Standard": "4.10.0",
-          "Azure.AI.Agents.Persistent": "1.0.0",
+          "Azure.AI.Agents.Persistent": "1.2.0-beta.5",
           "Azure.AI.DocumentIntelligence": "1.0.0",
-          "Azure.AI.OpenAI": "2.2.0-beta.5",
-          "Azure.Core": "1.47.1",
+          "Azure.AI.OpenAI": "2.3.0-beta.2",
+          "Azure.Core": "1.47.3",
           "Azure.Data.Tables": "12.8.0",
           "Azure.Identity": "1.13.1",
           "Azure.Search.Documents": "11.7.0-beta.4",
@@ -1357,8 +1364,8 @@
           "Microsoft.AspNetCore.OData": "8.0.2",
           "Microsoft.AspNetCore.Routing": "2.2.2",
           "Microsoft.AspNetCore.Routing.Abstractions": "2.2.0",
-          "Microsoft.Azure.Cosmos": "3.39.2",
-          "Microsoft.Azure.Cosmos.Direct": "3.20.0",
+          "Microsoft.Azure.Cosmos": "3.55.0",
+          "Microsoft.Azure.Cosmos.Direct": "3.41.3",
           "Microsoft.Azure.Kusto.Data": "11.2.2",
           "Microsoft.Azure.Kusto.Ingest": "11.2.2",
           "Microsoft.Azure.Management.Automation": "2.0.7",
@@ -1380,27 +1387,33 @@
           "Microsoft.CodeAnalysis.Common": "4.8.0-2.final",
           "Microsoft.CodeAnalysis.Scripting.Common": "4.8.0-2.final",
           "Microsoft.Data.SqlClient": "5.2.2",
+          "Microsoft.Extensions.AI": "9.9.0",
+          "Microsoft.Extensions.AI.Evaluation": "9.9.0",
+          "Microsoft.Extensions.AI.Evaluation.Quality": "9.9.0",
+          "Microsoft.Extensions.AI.OpenAI": "9.9.0-preview.1.25458.4",
           "Microsoft.Extensions.Configuration": "8.0.0",
           "Microsoft.Extensions.Configuration.Abstractions": "8.0.0",
           "Microsoft.Extensions.DependencyInjection": "9.0.0",
           "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.0",
           "Microsoft.Extensions.FileProviders.Abstractions": "8.0.0",
-          "Microsoft.Extensions.Logging": "8.0.0",
+          "Microsoft.Extensions.Logging": "8.0.1",
           "Microsoft.Extensions.Primitives": "8.0.0",
-          "Microsoft.HostIntegration.LogicApps.Clients": "1.0.3029.120",
-          "Microsoft.IdentityModel.JsonWebTokens": "6.35.0",
-          "Microsoft.IdentityModel.Logging": "6.35.0",
-          "Microsoft.IdentityModel.Protocols": "6.35.0",
-          "Microsoft.IdentityModel.Protocols.OpenIdConnect": "6.35.0",
-          "Microsoft.IdentityModel.Tokens": "6.35.0",
+          "Microsoft.HostIntegration.LogicApps.Clients": "1.0.3249.126",
+          "Microsoft.IdentityModel.JsonWebTokens": "8.1.2",
+          "Microsoft.IdentityModel.Logging": "8.1.2",
+          "Microsoft.IdentityModel.Protocols": "8.1.2",
+          "Microsoft.IdentityModel.Protocols.OpenIdConnect": "8.1.2",
+          "Microsoft.IdentityModel.Tokens": "8.1.2",
           "Microsoft.OData.Core": "7.9.0",
           "Microsoft.OData.Edm": "7.9.0",
+          "Microsoft.SemanticKernel.Connectors.AzureAIInference": "1.61.0-beta",
           "Microsoft.Spatial": "7.9.0",
           "Microsoft.SqlServer.Types": "160.1000.6",
           "Microsoft.Windows.Compatibility": "8.0.10",
           "MimeKit": "2.10.1",
           "Newtonsoft.Json": "13.0.3",
           "Newtonsoft.Json.Schema": "3.0.15",
+          "Oracle.ManagedDataAccess.Core": "23.9.1",
           "PowerShellStandard.Library": "5.1.0",
           "RabbitMQ.Client": "6.8.1",
           "SSH.NET": "2024.1.0",
@@ -1408,17 +1421,16 @@
           "StackExchange.Redis": "2.8.16",
           "StreamJsonRpc": "2.21.69",
           "System.Configuration.ConfigurationManager": "8.0.1",
-          "System.DirectoryServices.Protocols": "8.0.0",
+          "System.DirectoryServices.Protocols": "8.0.2",
           "System.Drawing.Common": "8.0.10",
           "System.Formats.Asn1": "8.0.1",
-          "System.IdentityModel.Tokens.Jwt": "6.35.0",
+          "System.IdentityModel.Tokens.Jwt": "8.1.2",
           "System.Linq.Async": "6.0.1",
           "System.Reflection.Emit.Lightweight": "4.7.0",
           "System.Security.Cryptography.Csp": "4.3.0",
           "System.Security.Cryptography.Pkcs": "8.0.1",
           "System.Text.Encoding.CodePages": "8.0.0",
           "System.Text.Encodings.Web": "8.0.0",
-          "WindowsAzure.Storage": "9.3.3",
           "YamlDotNet": "11.2.1",
           "librdkafka.redist": "2.4.0"
         }
@@ -1430,8 +1442,13 @@
       },
       "Microsoft.Bcl.HashCode": {
         "type": "Transitive",
-        "resolved": "1.1.0",
-        "contentHash": "J2G1k+u5unBV+aYcwxo94ip16Rkp65pgWFb0R6zwJipzWNMgvqlWeuI7/+R+e8bob66LnSG+llLJ+z8wI94cHg=="
+        "resolved": "1.1.1",
+        "contentHash": "MalY0Y/uM/LjXtHfX/26l2VtN4LDNZ2OE3aumNOHDLsT4fNYy2hiHXI4CXCqKpNUNm7iJ2brrc4J89UdaL56FA=="
+      },
+      "Microsoft.Bcl.TimeProvider": {
+        "type": "Transitive",
+        "resolved": "8.0.1",
+        "contentHash": "C7kWHJnMRY7EvJev2S8+yJHZ1y7A4ZlLbA4NE+O23BDIAN5mHeqND1m+SKv1ChRS5YlCDW7yAMUe7lttRsJaAA=="
       },
       "Microsoft.Build.Framework": {
         "type": "Transitive",
@@ -1536,6 +1553,58 @@
         "resolved": "2.2.10",
         "contentHash": "zmGsm6b2y3STDa/Of7rdkkfTDV8VuGB8aCqIkLoJIQh5tL78K3zJ8OUyFKnfsaORXmGr9iOKwDkZfUjeXi+CwA=="
       },
+      "Microsoft.Extensions.AI": {
+        "type": "Transitive",
+        "resolved": "9.9.0",
+        "contentHash": "McRW8unhIw3kJ6F1Yd09L+YwhPUn+EO7LeM4fC9MbDZDFfVkd0ngUkq649nGsnmM0alc7pBGpj+jMKAxFomD0w==",
+        "dependencies": {
+          "Microsoft.Extensions.AI.Abstractions": "9.9.0",
+          "Microsoft.Extensions.Caching.Abstractions": "8.0.0",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2",
+          "Microsoft.Extensions.Logging.Abstractions": "8.0.3"
+        }
+      },
+      "Microsoft.Extensions.AI.Abstractions": {
+        "type": "Transitive",
+        "resolved": "9.9.0",
+        "contentHash": "wzE8iwSl/I+oHf4hgMhwTL+6kOYqFaAGIUt1gp9SrYUgTs48KrDbgJMtL4jbuYt6gFLXXOMcVSiGNqHEdyLoBg=="
+      },
+      "Microsoft.Extensions.AI.AzureAIInference": {
+        "type": "Transitive",
+        "resolved": "9.7.1-preview.1.25365.4",
+        "contentHash": "u6pGhjtQVEvZbpx7ICspmA40J8NJHS+PK1/mkOBH2osD7GvIBkew3Y1WggfXC54JekFWk2alBzfQvQvRedI5eA==",
+        "dependencies": {
+          "Azure.AI.Inference": "1.0.0-beta.4",
+          "Microsoft.Extensions.AI.Abstractions": "9.7.1",
+          "System.Memory.Data": "8.0.1",
+          "System.Text.Json": "8.0.6"
+        }
+      },
+      "Microsoft.Extensions.AI.Evaluation": {
+        "type": "Transitive",
+        "resolved": "9.9.0",
+        "contentHash": "7XvUnna4G/Fa+EQqkxaDywExtAsvRTiE7CROHJ8wAo3sDLwenER7ZIHgm1qAjzch+ZHXHVyZM/yI1GCp8O4VVg==",
+        "dependencies": {
+          "Microsoft.Extensions.AI.Abstractions": "9.9.0"
+        }
+      },
+      "Microsoft.Extensions.AI.Evaluation.Quality": {
+        "type": "Transitive",
+        "resolved": "9.9.0",
+        "contentHash": "lM3AFr8L02wdlCYMBdSGfv2GdWekMoy9/W20BgXnaH1AGmqTr6ahbcMh2QwA/QckVjzRLc4sEZsqQEz3aoBvFg==",
+        "dependencies": {
+          "Microsoft.Extensions.AI.Evaluation": "9.9.0"
+        }
+      },
+      "Microsoft.Extensions.AI.OpenAI": {
+        "type": "Transitive",
+        "resolved": "9.9.0-preview.1.25458.4",
+        "contentHash": "RzcYc2TQbr5nMslrLiQvtVwrQrHmppZVnKGCTExynnon7/hGLSxGxGM2Npq5fIjwn4mjIFwExH3+zmJ4noTlWw==",
+        "dependencies": {
+          "Microsoft.Extensions.AI.Abstractions": "9.9.0",
+          "OpenAI": "2.4.0"
+        }
+      },
       "Microsoft.Extensions.Azure": {
         "type": "Transitive",
         "resolved": "1.7.4",
@@ -1552,10 +1621,10 @@
       },
       "Microsoft.Extensions.Caching.Abstractions": {
         "type": "Transitive",
-        "resolved": "6.0.0",
-        "contentHash": "bcz5sSFJbganH0+YrfvIjJDIcKNW7TL07C4d1eTmXy/wOt52iz4LVogJb6pazs7W0+74j0YpXFErvp++Aq5Bsw==",
+        "resolved": "8.0.0",
+        "contentHash": "3KuSxeHoNYdxVYfg2IRZCThcrlJ1XJqIXkAWikCsbm5C/bCjv7G0WoKDyuR98Q+T607QT2Zl5GsbGRkENcV2yQ==",
         "dependencies": {
-          "Microsoft.Extensions.Primitives": "6.0.0"
+          "Microsoft.Extensions.Primitives": "8.0.0"
         }
       },
       "Microsoft.Extensions.Caching.Memory": {
@@ -1743,12 +1812,12 @@
       },
       "Microsoft.Extensions.Logging": {
         "type": "Transitive",
-        "resolved": "8.0.0",
-        "contentHash": "tvRkov9tAJ3xP51LCv3FJ2zINmv1P8Hi8lhhtcKGqM+ImiTCC84uOPEI4z8Cdq2C3o9e+Aa0Gw0rmrsJD77W+w==",
+        "resolved": "8.0.1",
+        "contentHash": "4x+pzsQEbqxhNf1QYRr5TDkLP9UsLT3A6MdRKDDEgrW7h1ljiEPgTNhKYUhNCCAaVpQECVQ+onA91PTPnIp6Lw==",
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection": "8.0.0",
-          "Microsoft.Extensions.Logging.Abstractions": "8.0.0",
-          "Microsoft.Extensions.Options": "8.0.0"
+          "Microsoft.Extensions.DependencyInjection": "8.0.1",
+          "Microsoft.Extensions.Logging.Abstractions": "8.0.2",
+          "Microsoft.Extensions.Options": "8.0.2"
         }
       },
       "Microsoft.Extensions.Logging.Abstractions": {
@@ -1784,8 +1853,8 @@
       },
       "Microsoft.Extensions.Options": {
         "type": "Transitive",
-        "resolved": "8.0.0",
-        "contentHash": "JOVOfqpnqlVLUzINQ2fox8evY2SKLYJ3BV8QDe/Jyp21u1T7r45x/R/5QdteURMR5r01GxeJSBBUOCOyaNXA3g==",
+        "resolved": "8.0.2",
+        "contentHash": "dWGKvhFybsaZpGmzkGCbNNwBD1rVlWzrZKANLW/CcbFJpCEceMCGzT7zZwHOGBCbwM0SzBuceMj5HN1LKV1QqA==",
         "dependencies": {
           "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.0",
           "Microsoft.Extensions.Primitives": "8.0.0"
@@ -1807,6 +1876,14 @@
         "resolved": "8.0.0",
         "contentHash": "bXJEZrW9ny8vjMF1JV253WeLhpEVzFo1lyaZu1vQ4ZxWUlVvknZ/+ftFgVheLubb4eZPSwwxBeqS1JkCOjxd8g=="
       },
+      "Microsoft.Extensions.VectorData.Abstractions": {
+        "type": "Transitive",
+        "resolved": "9.7.0",
+        "contentHash": "Vth/omSCX2vR0JabzSRU/hdPhr0CvUVZlaS2lJPWHrEwvak8ntrQLDtLMtMiWKSvviGBe/WmjUW8gA3qqn9tjw==",
+        "dependencies": {
+          "Microsoft.Extensions.AI.Abstractions": "9.5.0"
+        }
+      },
       "Microsoft.Extensions.WebEncoders": {
         "type": "Transitive",
         "resolved": "2.2.0",
@@ -1819,8 +1896,8 @@
       },
       "Microsoft.HostIntegration.LogicApps.Clients": {
         "type": "Transitive",
-        "resolved": "1.0.3029.120",
-        "contentHash": "X1snLLjpHQ+YkcKJZE/GYKl9XTAOI2PYD/lDHWyHQb5cXhfM4dvlNuBnxrlx+s9vVusalieLBPfSWjRAU7gDCg==",
+        "resolved": "1.0.3249.126",
+        "contentHash": "bViuVt1iM8tHHxK11gCkvPDY/eailUfNqkoK/GJfWYpR6SUvFUeA0xqnYLwR5cNYw5QV5BmCg5hB/k2pozjDUA==",
         "dependencies": {
           "Microsoft.Win32.Registry": "5.0.0",
           "Newtonsoft.Json": "13.0.2",
@@ -1853,54 +1930,50 @@
       },
       "Microsoft.IdentityModel.Abstractions": {
         "type": "Transitive",
-        "resolved": "6.35.0",
-        "contentHash": "xuR8E4Rd96M41CnUSCiOJ2DBh+z+zQSmyrYHdYhD6K4fXBcQGVnRCFQ0efROUYpP+p0zC1BLKr0JRpVuujTZSg=="
+        "resolved": "8.1.2",
+        "contentHash": "QSSDer3kvyTdNq6BefgX4EYi1lsia2zJUh5CfIMZFQUh6BhrXK1WE4i2C9ltUmmuUjoeVVX6AaSo9NZfpTGNdw=="
       },
       "Microsoft.IdentityModel.JsonWebTokens": {
         "type": "Transitive",
-        "resolved": "6.35.0",
-        "contentHash": "9wxai3hKgZUb4/NjdRKfQd0QJvtXKDlvmGMYACbEC8DFaicMFCFhQFZq9ZET1kJLwZahf2lfY5Gtcpsx8zYzbg==",
+        "resolved": "8.1.2",
+        "contentHash": "AWQINMvtamdYBqtG8q8muyYTfA9i5xRBEsMKQdzOn5xRzhVVDSzsNGYof1docfF3pX4hNRUpHlzs61RP0reZMw==",
         "dependencies": {
-          "Microsoft.IdentityModel.Tokens": "6.35.0",
-          "System.Text.Encoding": "4.3.0",
-          "System.Text.Encodings.Web": "4.7.2",
-          "System.Text.Json": "4.7.2"
+          "Microsoft.Bcl.TimeProvider": "8.0.1",
+          "Microsoft.IdentityModel.Tokens": "8.1.2"
         }
       },
       "Microsoft.IdentityModel.Logging": {
         "type": "Transitive",
-        "resolved": "6.35.0",
-        "contentHash": "jePrSfGAmqT81JDCNSY+fxVWoGuJKt9e6eJ+vT7+quVS55nWl//jGjUQn4eFtVKt4rt5dXaleZdHRB9J9AJZ7Q==",
+        "resolved": "8.1.2",
+        "contentHash": "pEn//qKJcEXDsLHLzACFrT3a2kkpIGOXLEYkcuxjqWoeDnbeotu0LY9fF8+Ds9WWpVE9ZGlxXamT0VR8rxaQeA==",
         "dependencies": {
-          "Microsoft.IdentityModel.Abstractions": "6.35.0"
+          "Microsoft.IdentityModel.Abstractions": "8.1.2"
         }
       },
       "Microsoft.IdentityModel.Protocols": {
         "type": "Transitive",
-        "resolved": "6.35.0",
-        "contentHash": "BPQhlDzdFvv1PzaUxNSk+VEPwezlDEVADIKmyxubw7IiELK18uJ06RQ9QKKkds30XI+gDu9n8j24XQ8w7fjWcg==",
+        "resolved": "8.1.2",
+        "contentHash": "Yu3UJWIFX2/5m2MZskECqByr62L8A0uTtTblWIxy0wJNUg0OJGhIK6oRdpcZ8xbSJYD/SOE8psjo5IXRqC3Bsw==",
         "dependencies": {
-          "Microsoft.IdentityModel.Logging": "6.35.0",
-          "Microsoft.IdentityModel.Tokens": "6.35.0"
+          "Microsoft.IdentityModel.Tokens": "8.1.2"
         }
       },
       "Microsoft.IdentityModel.Protocols.OpenIdConnect": {
         "type": "Transitive",
-        "resolved": "6.35.0",
-        "contentHash": "LMtVqnECCCdSmyFoCOxIE5tXQqkOLrvGrL7OxHg41DIm1bpWtaCdGyVcTAfOQpJXvzND9zUKIN/lhngPkYR8vg==",
+        "resolved": "8.1.2",
+        "contentHash": "eEtnzZiYymJYaguYeIXyviUocltBQzeYI0bEtot1Nrnl+qklCZARgk+SAaeYfdmc9CYo7aqP5UJ78rTTSTpQGQ==",
         "dependencies": {
-          "Microsoft.IdentityModel.Protocols": "6.35.0",
-          "System.IdentityModel.Tokens.Jwt": "6.35.0"
+          "Microsoft.IdentityModel.Protocols": "8.1.2",
+          "System.IdentityModel.Tokens.Jwt": "8.1.2"
         }
       },
       "Microsoft.IdentityModel.Tokens": {
         "type": "Transitive",
-        "resolved": "6.35.0",
-        "contentHash": "RN7lvp7s3Boucg1NaNAbqDbxtlLj5Qeb+4uSS1TeK5FSBVM40P4DKaTKChT43sHyKfh7V0zkrMph6DdHvyA4bg==",
+        "resolved": "8.1.2",
+        "contentHash": "ZSzGsAA3BY20XHnsp8OjrHFtpd+pQtiu4UJDjPtXwCtEzcE5CjWP/8iZEJXy5AxVEFB0z6EwLSN+T1Fsdpjifw==",
         "dependencies": {
-          "Microsoft.CSharp": "4.5.0",
-          "Microsoft.IdentityModel.Logging": "6.35.0",
-          "System.Security.Cryptography.Cng": "4.5.0"
+          "Microsoft.Bcl.TimeProvider": "8.0.1",
+          "Microsoft.IdentityModel.Logging": "8.1.2"
         }
       },
       "Microsoft.IO.RecyclableMemoryStream": {
@@ -1959,6 +2032,36 @@
           "Microsoft.OData.Edm": "[7.9.0, 8.0.0)",
           "Microsoft.Spatial": "[7.9.0, 8.0.0)",
           "System.ComponentModel.Annotations": "4.6.0"
+        }
+      },
+      "Microsoft.SemanticKernel.Abstractions": {
+        "type": "Transitive",
+        "resolved": "1.61.0",
+        "contentHash": "fgoTP3ndnu2ejdxGw5cgGEa7486YPDlwmIqd3bjH04F8VNQViuLwvkIamrHAS6FWQqJrqXphQOcisWiCNvB2eA==",
+        "dependencies": {
+          "Microsoft.Bcl.HashCode": "1.1.1",
+          "Microsoft.Extensions.AI": "9.7.1",
+          "Microsoft.Extensions.VectorData.Abstractions": "9.7.0"
+        }
+      },
+      "Microsoft.SemanticKernel.Connectors.AzureAIInference": {
+        "type": "Transitive",
+        "resolved": "1.61.0-beta",
+        "contentHash": "BUoV2t1r/QaQrs8jOL929F3Sm+xAae0HkbItP+wL44p+/4k1Tnt++895PMIwydhJopmthGuPVGaYYg4XiZa9pQ==",
+        "dependencies": {
+          "Microsoft.Extensions.AI": "9.7.1",
+          "Microsoft.Extensions.AI.AzureAIInference": "9.7.1-preview.1.25365.4",
+          "Microsoft.SemanticKernel.Core": "1.61.0"
+        }
+      },
+      "Microsoft.SemanticKernel.Core": {
+        "type": "Transitive",
+        "resolved": "1.61.0",
+        "contentHash": "p+zDwxBl63Ae/LZyWWcJUPs/MFwqi9nf5lSbvrs/gYqKPgs3ig5xOqtDpK7MT8zn2f99s63R5na7zbr+4P/TSw==",
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection": "8.0.1",
+          "Microsoft.SemanticKernel.Abstractions": "1.61.0",
+          "System.Numerics.Tensors": "9.0.7"
         }
       },
       "Microsoft.Spatial": {
@@ -2227,10 +2330,22 @@
       },
       "OpenAI": {
         "type": "Transitive",
-        "resolved": "2.2.0",
-        "contentHash": "MSFrQXZsgdwcJq3b8159oA0sYRJk0Io5Rg+MhbNs1NFIhwQ7IlSP2jao7V0NqBqCRfVhvoNxPZeVOqgbOiZ/Nw==",
+        "resolved": "2.4.0",
+        "contentHash": "hHPAIR84Q1w52YcFSbp/yT8+BuPn1w16fY/pX22kyi8SKcVSfcKCQrBC5Fi5aH7WY2uWDB3xQOF9sI0lBB/a3g==",
         "dependencies": {
-          "System.ClientModel": "1.4.2"
+          "System.ClientModel": "1.6.1"
+        }
+      },
+      "Oracle.ManagedDataAccess.Core": {
+        "type": "Transitive",
+        "resolved": "23.9.1",
+        "contentHash": "WDQxe50dzRdtNoPKiFwF5p4Zv6AGwM7IKfnWQa7/ijd0k+vT6RBmwLRjtS0wn4C3PIamygy1Vn6AV3GgNkkGXg==",
+        "dependencies": {
+          "System.Diagnostics.PerformanceCounter": "8.0.0",
+          "System.DirectoryServices.Protocols": "8.0.2",
+          "System.Formats.Asn1": "8.0.1",
+          "System.Memory": "4.6.0",
+          "System.Security.Cryptography.Pkcs": "8.0.1"
         }
       },
       "Parlot": {
@@ -2515,8 +2630,8 @@
       },
       "System.ClientModel": {
         "type": "Transitive",
-        "resolved": "1.5.1",
-        "contentHash": "k2jKSO0X45IqhVOT9iQB4xralNN9foRQsRvXBTyRpAVxyzCJlG895T9qYrQWbcJ6OQXxOouJQ37x5nZH5XKK+A==",
+        "resolved": "1.6.1",
+        "contentHash": "xcHHhDqB5MnOOY8yIn64Vzp6gtBEs6k5J1hluG04CrShSvQNXOx4PSDs7wJiXLDidlY/FZJmxJdKTKskyJwjvw==",
         "dependencies": {
           "Microsoft.Extensions.Logging.Abstractions": "8.0.3",
           "System.Memory.Data": "8.0.1"
@@ -2704,8 +2819,8 @@
       },
       "System.DirectoryServices.Protocols": {
         "type": "Transitive",
-        "resolved": "8.0.0",
-        "contentHash": "puwJxURHDrYLGTQdsHyeMS72ClTqYa4lDYz6LHSbkZEk5hq8H8JfsO4MyYhB5BMMxg93jsQzLUwrnCumj11UIg=="
+        "resolved": "8.0.2",
+        "contentHash": "7pSU+qkmdkwbikAvn4kpvClfyffaR7dYJw7ucBtO5d6m/7wgKZIULOZAGFLMIMOFFmg7xC67TYKptHxcbqQm+Q=="
       },
       "System.Drawing.Common": {
         "type": "Transitive",
@@ -2756,11 +2871,11 @@
       },
       "System.IdentityModel.Tokens.Jwt": {
         "type": "Transitive",
-        "resolved": "6.35.0",
-        "contentHash": "yxGIQd3BFK7F6S62/7RdZk3C/mfwyVxvh6ngd1VYMBmbJ1YZZA9+Ku6suylVtso0FjI0wbElpJ0d27CdsyLpBQ==",
+        "resolved": "8.1.2",
+        "contentHash": "UoidlNYjML1ZbV5s8bLP84VpxDzv8uhHzyt5YkZwqLmFTmtOQheNuTKpR/5UWmO5Ka4JT3kVmhUNq5Li733wTg==",
         "dependencies": {
-          "Microsoft.IdentityModel.JsonWebTokens": "6.35.0",
-          "Microsoft.IdentityModel.Tokens": "6.35.0"
+          "Microsoft.IdentityModel.JsonWebTokens": "8.1.2",
+          "Microsoft.IdentityModel.Tokens": "8.1.2"
         }
       },
       "System.IO": {
@@ -2927,8 +3042,8 @@
       },
       "System.Memory": {
         "type": "Transitive",
-        "resolved": "4.5.5",
-        "contentHash": "XIWiDvKPXaTveaB7HVganDlOCRoj03l+jrwNvcge/t8vhGYKvqV+dMv6G4SAX2NoNmN0wZfVPTAlFwZcZvVOUw=="
+        "resolved": "4.6.0",
+        "contentHash": "OEkbBQoklHngJ8UD8ez2AERSk2g+/qpAaSWWCBFbpH727HxDq5ydVkuncBaKcKfwRqXGWx64dS6G1SUScMsitg=="
       },
       "System.Memory.Data": {
         "type": "Transitive",
@@ -3012,6 +3127,11 @@
           "System.Runtime": "4.3.0",
           "System.Threading.Tasks": "4.3.0"
         }
+      },
+      "System.Numerics.Tensors": {
+        "type": "Transitive",
+        "resolved": "9.0.7",
+        "contentHash": "/Rpy1cFv8G0ONh8dxmsX0bmWyZ1lrde+T8Occ+N6bDTNFr+E6wWaC/ImI2zW9Mt6Bo2fzuEcRc7J5ke5t97TYQ=="
       },
       "System.Numerics.Vectors": {
         "type": "Transitive",
@@ -3609,15 +3729,6 @@
         "type": "Transitive",
         "resolved": "6.1.0",
         "contentHash": "UGdtyKWJqXXinyvGB9X6NVoIYbTAidoZYmn3aXzxeEYC9+OL8vF36eDt1qjb6RqBkWDl4v7iE84ecI+dFhA80A=="
-      },
-      "WindowsAzure.Storage": {
-        "type": "Transitive",
-        "resolved": "9.3.3",
-        "contentHash": "VUV8j6dzkU/7vDgk5k+ob5g7nnch2fNByr0p9aOxMGFGk+tAnTehrZ4qnClF04CVozP1GNN2zrnbsxCmr+iZBg==",
-        "dependencies": {
-          "NETStandard.Library": "1.6.1",
-          "Newtonsoft.Json": "10.0.2"
-        }
       },
       "XmlResolver": {
         "type": "Transitive",
